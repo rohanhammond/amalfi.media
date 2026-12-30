@@ -1,0 +1,76 @@
+/* Keep the heading in normal flow even when ScrollTrigger adds a pin spacer. */
+#portfolio {
+  --storytelling-hero-overlap: 0px;
+  display:block;
+  min-height:0;
+  margin-top:0;
+  padding:clamp(5rem,8vw,9rem) 6vw;
+}
+#portfolio .storytelling__headline-track,
+#portfolio .storytelling__composition {width:min(100%,1240px);min-height:0;margin:auto}
+#portfolio .pin-spacer, #portfolio .storytelling__headline-pin {
+  position:static!important;transform:none!important;width:100%!important;
+  height:auto!important;max-height:none!important;max-width:none!important;
+  margin:0!important;padding:0!important;
+}
+#portfolio .storytelling__headline-mask {display:none}
+#storytelling-heading {
+  color:var(--color-ink);font-size:min(7.2vw,6.4rem);line-height:1.04;
+  letter-spacing:-.043em;text-wrap:balance;
+}
+#portfolio .storytelling__composition {
+  display:grid;grid-template-columns: 4fr 5fr;align-items:center;
+  gap:min(7vw,7rem);padding:clamp(2rem,5vw,5rem) 0 0;
+}
+#portfolio .storytelling__media {width:100%;height:auto;max-height:none;aspect-ratio:4/5;margin:0}
+#portfolio .storytelling__media img {object-position:50% 25%}
+#portfolio .storytelling__copy {width:100%;margin:0}
+#portfolio .storytelling__copy h3 {font-size:min(3.7vw,3.3rem);line-height:1.1;letter-spacing:-.035em;max-width:none;text-wrap:balance}
+#portfolio .storytelling__eyebrow {text-wrap:balance;line-height:1.7;word-spacing:.05em}
+#services .services-showcase__title {font-size:min(5.35vw,10svh,6rem);line-height:1.04;letter-spacing:-.025em;gap:2svh}
+#services .services-showcase__copy {z-index:3;min-width:0;padding:4rem 1rem}
+#services .services-showcase__image-card {width:min(19vw,30svh);margin:0}
+#services .services-showcase__image-card--photography {top:5%;left:2%}
+#services .services-showcase__image-card--videography {top:7%;right:2%}
+#services .services-showcase__image-card--web {top:auto;bottom:4%;left:2%}
+#services .services-showcase__image-card--content {top:auto;bottom:4%;right:2%}
+#community-cta {--community-cta-pan-distance:0px;min-height:clamp(30rem,51vw,65rem);align-items:end}
+#community-cta .community-cta__media-track img {object-position:50% 14%}
+#community-cta .community-cta__media:after {background:linear-gradient(transparent 24%,#090f15a6 67%,#090f15de)}
+#community-cta .community-cta__content {padding:0 5vw clamp(2rem,5vw,6rem)}
+#community-cta-heading {font-size:clamp(2.35rem,5.5vw,7rem);max-width:16ch;letter-spacing:-.035em;line-height:1.05}
+@media(max-width:720px){
+  #storytelling-heading {font-size:10.5vw}
+  #portfolio .storytelling__composition {grid-template-columns:1fr}
+  #portfolio .storytelling__media {aspect-ratio:1/1}
+  #portfolio .storytelling__copy h3 {font-size:7.3vw}
+  #services .services-showcase__title {font-size:8.2vw}
+  #services .services-showcase__image-card {width:24vw;opacity:.23}
+  #services .services-showcase__demo-button {letter-spacing:.16em}
+  #community-cta {min-height:max(25rem,85vw)}
+  #community-cta .community-cta__media-track {height:100%;top:0;background:#090f15}
+  #community-cta .community-cta__media-track picture {height:80vw}
+  #community-cta .community-cta__media:after {background:linear-gradient(transparent 27vw,#090f15 80vw)}
+  #community-cta-heading {font-size:8.6vw}
+}
+
+#community-cta-heading::first-letter { text-transform:uppercase }
+
+/* Temporary while the three hosted Loew Next files are unavailable.
+   Remove this block once the webfont kit is restored. */
+@font-face {
+  font-family:"Loew Next Local";
+  src:local("Loew Next Regular"),local("LoewNext-Regular"),local("Loew Next");
+  font-weight:400;
+}
+@font-face {
+  font-family:"Loew Next Local";
+  src:local("Loew Next Medium"),local("LoewNext-Medium");
+  font-weight:500;
+}
+@font-face {
+  font-family:"Loew Next Local";
+  src:local("Loew Next Bold"),local("LoewNext-Bold");
+  font-weight:600 800;
+}
+html:root { --font-brand:"Loew Next Local", system-ui, sans-serif }

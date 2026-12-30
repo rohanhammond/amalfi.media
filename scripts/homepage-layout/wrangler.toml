@@ -1,0 +1,13 @@
+name = "amalfi-home-layout"
+main = "worker.js"
+compatibility_date = "2026-05-21"
+workers_dev = false
+preview_urls = false
+routes = [{ pattern = "amalfi.media/_astro/index@_@astro.BcdpZNF7.css", zone_name = "amalfi.media" }]
+[[services]]
+binding = "SITE"
+service = "amalfimedia"
+[[rules]]
+type = "Text"
+globs = ["**/*.css"]
+fallthrough = true
